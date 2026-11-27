@@ -1,0 +1,46 @@
+COMO RODAR O PAINEL LOCALMENTE
+================================
+
+1) Estrutura de pastas necessária (tudo na mesma pasta):
+   app.py
+   Pcd2026.csv          <- copie da sua pasta de uploads (não incluído aqui pelo tamanho, ~350MB)
+   BR_UF_IBGE.json
+   assets/
+     logo_pcd.jpg
+     pix.png
+     yneo.mp4
+
+2) Instalar dependências (uma vez):
+   pip install -r requirements.txt
+
+3) Rodar:
+   python app.py
+
+4) Abrir no navegador o endereço que aparecer no terminal
+   (normalmente http://127.0.0.1:8050)
+
+O QUE FOI CORRIGIDO EM RELAÇÃO AO app.py ORIGINAL
+==================================================
+O arquivo original tinha 3 componentes dcc.Graph declarados no layout
+(nas abas 7, 8 e 9) que NUNCA recebiam dados, porque faltavam os
+callbacks correspondentes. Isso fazia esses gráficos aparecerem em
+branco no painel. Foram adicionados:
+
+- Aba 7 ("Impacto por Faixa Etária"):
+  grafico-faixa-salario   -> salário médio por faixa etária
+  grafico-faixa-horas     -> horas contratuais médias por faixa etária
+  grafico-faixa-movimento -> admissões x demissões por faixa etária
+
+- Aba 8 ("Série Temporal por Sexo"):
+  grafico-serie-temporal-sexo -> evolução mensal de admissão+demissão
+  separada por Homem/Mulher
+
+- Aba 9 ("Distribuições"):
+  dist9-sexo, dist9-cor, dist9-pcd, dist9-grau, dist9-faixa, dist9-salario
+  -> réplica dos 6 gráficos de correlação da Aba 7 (TIPOTXT x cada
+  variável), como o próprio comentário do código pedia ("mesma regra
+  da aba 7"), filtrados por Ano/Mês.
+
+Toda a lógica de normalização de texto, siglas de UF, filtros de
+Ano/Mês e os demais gráficos/tabelas/mapa/modelos do app.py original
+foram mantidos exatamente como estavam.

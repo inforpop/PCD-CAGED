@@ -1,0 +1,383 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ac", "nome": "Acre" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-72.0, -7.0], [-73.0, -7.5], [-74.0, -8.5], [-73.5, -9.0],
+            [-72.5, -9.5], [-71.5, -9.0], [-71.0, -8.0], [-72.0, -7.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "al", "nome": "Alagoas" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-36.0, -9.0], [-37.0, -9.5], [-37.5, -10.0], [-36.5, -10.5],
+            [-35.5, -10.0], [-35.0, -9.5], [-36.0, -9.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ap", "nome": "Amapá" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-51.0, 2.0], [-52.0, 1.5], [-53.0, 1.0], [-53.5, 2.0],
+            [-52.5, 2.5], [-51.5, 2.5], [-51.0, 2.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "am", "nome": "Amazonas" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-60.0, -3.0], [-61.5, -4.0], [-63.0, -4.5], [-64.0, -3.5],
+            [-65.0, -2.5], [-64.0, -1.5], [-62.5, -1.0], [-61.0, -2.0],
+            [-60.0, -3.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ba", "nome": "Bahia" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-41.0, -12.0], [-42.0, -13.0], [-43.0, -14.0], [-44.0, -13.5],
+            [-43.5, -12.5], [-42.5, -11.5], [-41.5, -11.0], [-41.0, -12.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ce", "nome": "Ceará" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-39.0, -4.0], [-40.0, -4.5], [-41.0, -5.0], [-40.5, -3.5],
+            [-39.5, -3.0], [-39.0, -4.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "df", "nome": "Distrito Federal" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-47.9, -15.7], [-48.1, -15.8], [-48.0, -16.0], [-47.8, -15.9],
+            [-47.7, -15.8], [-47.9, -15.7]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "es", "nome": "Espírito Santo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-40.0, -19.0], [-41.0, -19.5], [-41.5, -20.0], [-40.5, -20.5],
+            [-39.5, -20.0], [-39.0, -19.5], [-40.0, -19.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "go", "nome": "Goiás" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-49.0, -16.0], [-50.0, -17.0], [-51.0, -17.5], [-50.5, -16.0],
+            [-49.5, -15.5], [-49.0, -16.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ma", "nome": "Maranhão" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-44.0, -3.0], [-45.0, -3.5], [-46.0, -4.0], [-45.5, -2.5],
+            [-44.5, -2.0], [-44.0, -3.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "mt", "nome": "Mato Grosso" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-55.0, -12.0], [-56.0, -13.0], [-57.0, -14.0], [-58.0, -13.0],
+            [-57.0, -11.5], [-56.0, -11.0], [-55.0, -12.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ms", "nome": "Mato Grosso do Sul" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-54.0, -20.0], [-55.0, -21.0], [-56.0, -22.0], [-57.0, -21.0],
+            [-56.0, -19.5], [-55.0, -19.0], [-54.0, -20.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "mg", "nome": "Minas Gerais" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-44.0, -19.0], [-45.0, -20.0], [-46.0, -21.0], [-47.0, -20.0],
+            [-46.0, -18.5], [-45.0, -18.0], [-44.0, -19.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "pa", "nome": "Pará" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-52.0, -1.0], [-53.0, -2.0], [-54.0, -2.5], [-55.0, -1.5],
+            [-54.0, -0.5], [-53.0, 0.0], [-52.0, -1.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "pb", "nome": "Paraíba" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-35.0, -7.0], [-36.0, -7.5], [-37.0, -8.0], [-36.5, -6.5],
+            [-35.5, -6.0], [-35.0, -7.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "pr", "nome": "Paraná" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-49.0, -25.0], [-50.0, -26.0], [-51.0, -26.5], [-52.0, -25.5],
+            [-51.0, -24.5], [-50.0, -24.0], [-49.0, -25.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "pe", "nome": "Pernambuco" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-35.0, -8.0], [-36.0, -8.5], [-37.0, -9.0], [-36.5, -7.5],
+            [-35.5, -7.0], [-35.0, -8.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "pi", "nome": "Piauí" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-42.0, -7.0], [-43.0, -8.0], [-44.0, -9.0], [-45.0, -8.0],
+            [-44.0, -6.5], [-43.0, -6.0], [-42.0, -7.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "rj", "nome": "Rio de Janeiro" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-42.0, -22.0], [-43.0, -23.0], [-44.0, -23.5], [-43.5, -22.0],
+            [-42.5, -21.5], [-42.0, -22.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "rn", "nome": "Rio Grande do Norte" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-35.0, -5.0], [-36.0, -5.5], [-37.0, -6.0], [-36.5, -4.5],
+            [-35.5, -4.0], [-35.0, -5.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "rs", "nome": "Rio Grande do Sul" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-51.0, -30.0], [-52.0, -31.0], [-53.0, -32.0], [-54.0, -31.0],
+            [-53.0, -29.5], [-52.0, -29.0], [-51.0, -30.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "ro", "nome": "Rondônia" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-62.0, -10.0], [-63.0, -11.0], [-64.0, -12.0], [-65.0, -11.0],
+            [-64.0, -9.5], [-63.0, -9.0], [-62.0, -10.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "rr", "nome": "Roraima" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-61.0, 2.0], [-62.0, 1.0], [-63.0, 1.5], [-64.0, 2.5],
+            [-63.0, 3.0], [-62.0, 2.5], [-61.0, 2.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "sc", "nome": "Santa Catarina" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-49.0, -27.0], [-50.0, -28.0], [-51.0, -28.5], [-52.0, -27.5],
+            [-51.0, -26.5], [-50.0, -26.0], [-49.0, -27.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "sp", "nome": "São Paulo" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-46.0, -23.0], [-47.0, -24.0], [-48.0, -24.5], [-49.0, -23.5],
+            [-48.0, -22.5], [-47.0, -22.0], [-46.0, -23.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "se", "nome": "Sergipe" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-37.0, -10.0], [-38.0, -10.5], [-39.0, -11.0], [-38.5, -9.5],
+            [-37.5, -9.0], [-37.0, -10.0]
+          ]
+        ]
+      }
+    },
+
+    {
+      "type": "Feature",
+      "properties": { "sigla": "to", "nome": "Tocantins" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-48.0, -10.0], [-49.0, -11.0], [-50.0, -11.5], [-51.0, -10.5],
+            [-50.0, -9.5], [-49.0, -9.0], [-48.0, -10.0]
+          ]
+        ]
+      }
+    }
+  ]
+}

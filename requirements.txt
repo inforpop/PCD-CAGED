@@ -1,0 +1,7 @@
+dash>=2.17
+pandas>=2.0
+plotly>=5.24
+numpy
+statsmodels
+gunicorn
+scikit-learn

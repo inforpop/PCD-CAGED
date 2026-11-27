@@ -1,0 +1,20 @@
+{
+  "name": "painel-pcd",
+  "description": "Painel do Mercado de Trabalho das Pessoas com Deficiência (2020-2025) - RAIS/CAGED",
+  "keywords": ["dash", "plotly", "python", "pcd", "caged"],
+  "env": {
+    "CSV_URL": {
+      "description": "URL pública para download do Pcd2026.csv no boot do dyno (S3, Dropbox com dl=1, Google Drive com link direto, etc.)",
+      "required": true
+    }
+  },
+  "buildpacks": [
+    { "url": "heroku/python" }
+  ],
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "standard-2x"
+    }
+  }
+}

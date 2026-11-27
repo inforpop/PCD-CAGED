@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel do Mercado de Trabalho das Pessoas com Deficiência</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Roboto, sans-serif;
+            background: linear-gradient(to bottom, #e6f2ff, #ffffff); /* 🔵 FUNDO IGUAL AO DAS ABAS */
+        }
+
+        .container {
+            width: 90%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .header img {
+            height: 80px;
+            margin: 0 20px;
+        }
+
+        .tabs {
+            margin-top: 20px;
+        }
+
+        .content-box {
+            border: 2px solid #1351B4;
+            padding: 20px;
+            background: linear-gradient(to bottom, #e6f2ff, #ffffff);
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.15);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 10px;
+            color: #333;
+            border-top: 2px solid #ccc;
+            background: linear-gradient(to right, #d9fdd3, #ffffff);
+            margin-top: 5px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .footer video {
+            width: 90px;
+            border-radius: 8px;
+            box-shadow: 0 0 6px rgba(0,0,0,0.2);
+        }
+
+        .footer img {
+            width: 90px;
+            margin-bottom: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Cabeçalho -->
+    <div class="header">
+        <img src="/assets/logo_pcd.jpg">
+        <h1 style="flex:1; text-align:center; color:#1351B4;">
+            Painel do Mercado de Trabalho das Pessoas com Deficiência<br>
+            no Período de 2020 a 2025
+        </h1>
+        <img src="https://upload.wikimedia.org/wikipedia/en/0/05/Flag_of_Brazil.svg">
+    </div>
+
+    <h4 style="text-align:center; margin-top:-10px; color:#333;">
+        Fonte dos Metadados: RAIS – CAGED – GOV.BR
+    </h4>
+
+    <p style="text-align:center; margin-bottom:30px;">
+        Link oficial dos microdados:
+        <a href="ftp://ftp.mtps.gov.br/pdet/microdados/" target="_blank" style="font-weight:bold; color:#1351B4;">
+            ftp://ftp.mtps.gov.br/pdet/microdados/
+        </a>
+    </p>
+
+    <!-- Aqui o Dash insere as abas -->
+    <div id="app"></div>
+
+    <!-- Rodapé -->
+    <div class="footer">
+        <div class="footer-content">
+
+            <div>
+                <video src="/assets/yneo.mp4" controls></video>
+            </div>
+
+            <div style="display:flex; flex-direction:column; justify-content:center;">
+                <h3 style="margin-bottom:8px; font-size:20px;">📞 Meus Contatos</h3>
+
+                <div style="font-size:16px; margin-bottom:6px;">
+                    📱 WhatsApp:
+                    <a href="https://wa.me/5521999618643" target="_blank">55 21 999618643</a>
+                </div>
+
+                <div style="font-size:16px; margin-bottom:6px;">
+                    ✉️ Email:
+                    <a href="mailto:inforpop@hotmail.com" target="_blank">inforpop@hotmail.com</a>
+                </div>
+
+                <div style="font-size:16px;">
+                    🔗 LinkedIn:
+                    <a href="https://www.linkedin.com/in/pedro-paulo-ribeiro-pcd-1451498/" target="_blank">
+                        Pedro Paulo Ribeiro
+                    </a>
+                </div>
+            </div>
+
+            <div style="display:flex; flex-direction:column; align-items:center;">
+                <img src="/assets/pix.png">
+                <div style="color:red; font-weight:bold; font-size:14px;">
+                    Contribuição Voluntária
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
